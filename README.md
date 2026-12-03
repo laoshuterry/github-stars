@@ -3,7 +3,7 @@
 FatMouse 的 GitHub Star 分类索引数据。共 **736** 个仓库、**22** 个分类，每个仓库都有一句中文简介和 2–5 个中文标签。
 
 - 数据：[`docs/stars.json`](docs/stars.json)（页面数据，由 `scripts/build_data.py` 生成）；人工整理内容在 [`data/curation.json`](data/curation.json)
-- 页面：`docs/` 目录发布到 GitHub Pages → https://laoshuterry.github.io/github-stars/
+- 页面：`docs/` 目录发布到 GitHub Pages → https://stars.bigfatrat.com/
 
 ## 数据结构（stars.json）
 
